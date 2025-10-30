@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\controllers\\invoicelinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\controllers\\invoicelinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\models\\minhadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\models\\minhadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|c:\\users\\joao miranda\\source\\repos\\webapplication_trabweb\\webapplication_trabweb\\webapplication_trabweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FEDBE7FF-16CF-4E3A-9DD0-1D4098E3078D}|WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj|solutionrelative:webapplication_trabweb\\webapplication_trabweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d7728c2-de0a-45b5-99aa-89b609dfde73}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MinhaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Models\\MinhaDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Models\\MinhaDbContext.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Models\\MinhaDbContext.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Models\\MinhaDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:05:06.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAA7wFMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:36:18.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowGEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:31:28.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Program.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:15:34.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InvoiceLinesController.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\InvoiceLinesController.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Controllers\\InvoiceLinesController.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\InvoiceLinesController.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Controllers\\InvoiceLinesController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowGEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:35:50.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Models\\Client.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:21:08.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoicesController.cs",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\InvoicesController.cs",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\Controllers\\InvoicesController.cs",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\Controllers\\InvoicesController.cs",
+              "RelativeToolTip": "WebApplication_TrabWeb\\Controllers\\InvoicesController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAA7wHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T20:35:15.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebApplication_TrabWeb.csproj",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj",
+              "RelativeToolTip": "WebApplication_TrabWeb\\WebApplication_TrabWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-09T20:27:44.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication_TrabWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\Joao Miranda\\source\\repos\\WebApplication_TrabWeb\\WebApplication_TrabWeb\\appsettings.json",
+              "RelativeToolTip": "WebApplication_TrabWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T20:13:38.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

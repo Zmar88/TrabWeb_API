@@ -1,0 +1,6 @@
+@WebApplication_TrabWeb_HostAddress = http://localhost:5017
+
+GET {{WebApplication_TrabWeb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
